@@ -1,0 +1,957 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yanis | Portfolio BTS SIO SISR</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BARRE DE NAVIGATION -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#accueil" class="logo">Portfolio Laabany Yanis<span>.</span></a>
+
+            <button id="menu-btn" aria-label="Ouvrir le menu"
+                aria-expanded="false" aria-controls="menu">☰</button>
+
+            <ul id="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#bts">BTS SIO</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#stages">Stages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+
+        <section id="accueil" class="hero">
+
+            <div class="hero-texte">
+
+                <p class="etiquette">PORTFOLIO • BTS SIO SISR</p>
+
+                <h1>Laabany Yanis</h1>
+
+                <h2>Étudiant en BTS SIO </h2>
+
+                <p>
+                    Étudiant en première année de BTS SIO,
+                    spécialisé dans les systèmes, les réseaux
+                    et la cybersécurité.
+                </p>
+
+                <p>Lycée Pasteur — Dole, France</p>
+
+                <div class="boutons">
+                    <a href="#projets" class="btn">
+                        Découvrir mes projets
+                    </a>
+
+                    <a href="#cv" class="btn secondaire">
+                        Mon CV
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-photo">
+                <img src="images/photo.jpg"
+                    alt="Photo de Yanis">
+            </div>
+
+        </section>
+
+
+        <!-- PRESENTATION PERSONNELLE -->
+
+        <section id="profil" class="section">
+
+            <p class="etiquette">01 — PRÉSENTATION</p>
+
+            <h2 class="titre">À propos de moi</h2>
+
+            <div class="presentation">
+
+                <img src="images/profil.jpg"
+                    alt="Présentation personnelle"
+                    class="image-presentation">
+
+                <div>
+
+                    <h3>Qui suis-je ?</h3>
+
+                    <p>
+                        Je m'appelle Yanis Laabany j'ai 18 ans et je suis actuellement
+                        étudiant en première année de BTS Services
+                        Informatiques aux Organisations au lycée
+                        Pasteur à Dole.
+                    </p>
+
+                    <p>
+                        J'ai choisi la spécialité SISR afin de
+                        développer mes connaissances dans
+                        l'administration des systèmes, la gestion
+                        des réseaux et la sécurité informatique.
+                    </p>
+
+                    <p>
+                        À travers ce portfolio, je souhaite
+                        présenter mon parcours, mes compétences,
+                        mes projets et mes expériences
+                        professionnelles.
+                    </p>
+
+                    <a href="#contact" class="btn">
+                        Me contacter
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRESENTATION DU BTS SIO -->
+
+        <section id="bts" class="section">
+
+            <p class="etiquette">02 — MA FORMATION</p>
+
+            <h2 class="titre">Présentation du BTS SIO</h2>
+
+            <p>
+                Le BTS Services Informatiques aux Organisations
+                (SIO) est un diplôme de niveau Bac+2 qui se
+                prépare en deux ans. Il forme les étudiants
+                aux métiers de l'informatique et aux besoins
+                numériques des entreprises et des organisations.
+            </p>
+
+            <div class="chiffres">
+
+                <div class="chiffre">
+                    <strong>2 ans</strong>
+                    <p>Durée de formation</p>
+                </div>
+
+                <div class="chiffre">
+                    <strong>Bac+2</strong>
+                    <p>Niveau du diplôme</p>
+                </div>
+
+                <div class="chiffre">
+                    <strong>2</strong>
+                    <p>Spécialités</p>
+                </div>
+
+            </div>
+
+            <h3 class="sous-titre">Les deux spécialités</h3>
+
+            <div class="grille deux-colonnes">
+
+                <!-- SPECIALITE SISR -->
+
+                <article class="carte option-sisr">
+
+                    <img src="images/sisr.jpg"
+                        alt="Illustration de la spécialité SISR">
+
+                    <span class="badge">Mon option</span>
+
+                    <h3>SISR</h3>
+
+                    <h4>
+                        Solutions d'infrastructure,
+                        systèmes et réseaux
+                    </h4>
+
+                    <p>
+                        Cette spécialité forme les étudiants
+                        à l'installation, à l'administration,
+                        à la maintenance et à la sécurisation
+                        des infrastructures informatiques.
+                    </p>
+
+                    <h4>Les enseignements</h4>
+
+                    <ul>
+                        <li>Administration des systèmes</li>
+                        <li>Configuration des réseaux</li>
+                        <li>Virtualisation</li>
+                        <li>Cybersécurité</li>
+                        <li>Maintenance informatique</li>
+                    </ul>
+
+                    <h4>Les débouchés professionnels</h4>
+
+                    <ul>
+                        <li>Technicien systèmes et réseaux</li>
+                        <li>Technicien informatique</li>
+                        <li>Administrateur systèmes et réseaux</li>
+                        <li>Technicien support informatique</li>
+                    </ul>
+
+                </article>
+
+                <!-- SPECIALITE SLAM -->
+
+                <article class="carte option-slam">
+
+                    <img src="images/slam.jpg"
+                        alt="Illustration de la spécialité SLAM">
+
+                    <h3>SLAM</h3>
+
+                    <h4>
+                        Solutions logicielles
+                        et applications métiers
+                    </h4>
+
+                    <p>
+                        Cette spécialité forme les étudiants
+                        à la conception, au développement
+                        et à la maintenance des applications
+                        informatiques.
+                    </p>
+
+                    <h4>Les enseignements</h4>
+
+                    <ul>
+                        <li>Programmation</li>
+                        <li>Développement web</li>
+                        <li>Bases de données</li>
+                        <li>Développement d'applications</li>
+                        <li>Sécurité des applications</li>
+                    </ul>
+
+                    <h4>Les débouchés professionnels</h4>
+
+                    <ul>
+                        <li>Développeur web</li>
+                        <li>Développeur d'applications</li>
+                        <li>Analyste programmeur</li>
+                        <li>Intégrateur web</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <div class="encadre">
+
+                <h3>Pourquoi avoir choisi l'option SISR ?</h3>
+
+                <p>
+                    J'ai choisi l'option SISR pour approfondir
+                    mes connaissances dans les infrastructures
+                    informatiques, comprendre le fonctionnement
+                    des réseaux et apprendre à sécuriser
+                    les systèmes informatiques.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PARCOURS SCOLAIRE -->
+
+        <section id="parcours" class="section">
+
+            <p class="etiquette">03 — MON PARCOURS</p>
+
+            <h2 class="titre">Parcours scolaire</h2>
+
+            <div class="timeline">
+
+                <div class="evenement">
+
+                    <span class="date">Actuellement</span>
+
+                    <h3>BTS SIO — Option SISR</h3>
+
+                    <p>Lycée Pasteur — Dole</p>
+
+                    <p>
+                        Formation dans les systèmes,
+                        les réseaux et la cybersécurité.
+                    </p>
+
+                </div>
+
+                <div class="evenement">
+
+                    <span class="date">2023-2026</span>
+
+                    <h3>Baccalauréat</h3>
+
+                    <p>Lycée Denis Diderot</p>
+
+                    <p>Le bac professionnelle    CIEL (Cybersécurité, Informatique et Réseaux, Électronique)</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPETENCES -->
+
+       
+<!-- COMPETENCES INFORMATIQUES -->
+
+<section id="competences" class="section">
+
+    <p class="etiquette">04 // TECHNICAL_SKILLS</p>
+
+    <h2 class="titre">Mes compétences informatiques</h2>
+
+    <p>
+        Voici les compétences informatiques que je développe
+        durant ma première année de BTS SIO option SISR,
+        à travers mes cours, mes travaux pratiques
+        et mes projets personnels.
+    </p>
+
+    <div class="grille quatre-colonnes">
+
+        <!-- DEVELOPPEMENT WEB -->
+
+        <article class="carte">
+
+            <img src="images/developpement.jpg"
+                 alt="Développement web">
+
+            <span class="icone-tech">[ WEB ]</span>
+
+            <h3>Développement web</h3>
+
+            <p>
+                Création et mise en forme de sites web
+                modernes et interactifs.
+            </p>
+
+            <div class="tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+            </div>
+
+        </article>
+
+
+        <!-- PROGRAMMATION -->
+
+        <article class="carte">
+
+            <img src="images/programmation.jpg"
+                 alt="Programmation informatique">
+
+            <span class="icone-tech">[ CODE ]</span>
+
+            <h3>Programmation</h3>
+
+            <p>
+                Découverte de la programmation,
+                des algorithmes et de la logique informatique.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Algorithmique</span>
+                <span>Variables</span>
+                <span>Boucles</span>
+                <span>Conditions</span>
+            </div>
+
+        </article>
+
+
+        <!-- SYSTEMES -->
+
+        <article class="carte">
+
+            <img src="images/systemes.jpg"
+                 alt="Systèmes d'exploitation">
+
+            <span class="icone-tech">[ SYS ]</span>
+
+            <h3>Systèmes</h3>
+
+            <p>
+                Installation, configuration et utilisation
+                des systèmes d'exploitation.
+            </p>
+
+            <div class="tags">
+                <span>Windows</span>
+                <span>Linux</span>
+                <span>Debian</span>
+                <span>Commandes Linux</span>
+                <span>Gestion des utilisateurs</span>
+            </div>
+
+        </article>
+
+
+        <!-- RESEAUX -->
+
+        <article class="carte">
+
+            <img src="images/reseaux.jpg"
+                 alt="Réseaux informatiques">
+
+            <span class="icone-tech">[ NET ]</span>
+
+            <h3>Réseaux informatiques</h3>
+
+            <p>
+                Compréhension du fonctionnement des réseaux
+                et configuration des équipements réseau.
+            </p>
+
+            <div class="tags">
+                <span>TCP/IP</span>
+                <span>IPv4</span>
+                <span>DNS</span>
+                <span>DHCP</span>
+                <span>Modèle OSI</span>
+                <span>Cisco Packet Tracer</span>
+            </div>
+
+        </article>
+
+
+        <!-- BASES DE DONNEES -->
+
+        <article class="carte">
+
+            <img src="images/database.jpg"
+                 alt="Bases de données">
+
+            <span class="icone-tech">[ SQL ]</span>
+
+            <h3>Bases de données</h3>
+
+            <p>
+                Création et interrogation de bases
+                de données relationnelles.
+            </p>
+
+            <div class="tags">
+                <span>SQL</span>
+                <span>MySQL</span>
+                <span>phpMyAdmin</span>
+                <span>Requêtes SQL</span>
+                <span>Modélisation</span>
+            </div>
+
+        </article>
+
+
+        
+
+
+        <!-- CYBERSECURITE -->
+
+        <article class="carte">
+
+            <img src="images/cybersecurite.jpg"
+                 alt="Cybersécurité">
+
+            <span class="icone-tech">[ SEC ]</span>
+
+            <h3>Cybersécurité</h3>
+
+            <p>
+                Découverte des menaces informatiques
+                et des méthodes de protection des données.
+            </p>
+
+            <div class="tags">
+                <span>Phishing</span>
+                <span>NIS 2</span>
+                <span>Pare-feu</span>
+                <span>Sauvegardes</span>
+                <span>Analyse des risques</span>
+            </div>
+
+        </article>
+
+
+        <!-- OUTILS INFORMATIQUES -->
+
+        <article class="carte">
+
+            <img src="images/outils.jpg"
+                 alt="Outils informatiques">
+
+            <span class="icone-tech">[ TOOLS ]</span>
+
+            <h3>Outils informatiques</h3>
+
+            <p>
+                Utilisation de logiciels professionnels
+                pour réaliser mes travaux et mes projets.
+            </p>
+
+            <div class="tags">
+                <span>Visual Studio Code</span>
+                <span>Excel</span>
+                <span>Word</span>
+                <span>PowerPoint</span>
+                <span>Git</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+        <!-- PROJETS -->
+
+        <section id="projets" class="section">
+
+            <p class="etiquette">05 — MES RÉALISATIONS</p>
+
+            <h2 class="titre">Mes projets informatiques</h2>
+
+            <div class="grille">
+
+
+<article class="carte projet">
+
+    <img src="images/glpi.jpg"
+         alt="Interface GLPI">
+
+    <span class="icone-tech">PROJECT_01</span>
+
+    <h3>Mise en place d'un serveur GLPI</h3>
+
+    <p class="date">Novembre 2026</p>
+
+    <p>
+        Installation et configuration de GLPI
+        pour la gestion du parc informatique
+        et le traitement des incidents.
+    </p>
+
+    <div class="tags">
+        <span>GLPI</span>
+        <span>Debian</span>
+        <span>VirtualBox</span>
+        <span>Apache</span>
+        <span>MariaDB</span>
+        <span>PHP</span>
+    </div>
+
+    <a href="projets/glpi.html"
+       class="btn secondaire">
+        Voir le projet →
+    </a>
+
+</article>
+
+
+                <article class="carte projet">
+
+    <img src="images/brawl-accueil.png"
+         alt="Interface du jeu Brawl Dice">
+
+    <span class="icone-tech">PROJECT_02</span>
+
+    <h3>Brawl Dice — Jeu de combat de dés</h3>
+
+    <p class="date">BTS SIO — Première année</p>
+
+    <p>
+        Développement d'un jeu de combat de dés
+        à deux joueurs avec C# et WPF.
+        Gestion des points de vie, des manches,
+        des dégâts et du gagnant.
+    </p>
+
+    <div class="tags">
+        <span>C#</span>
+        <span>WPF</span>
+        <span>XAML</span>
+        <span>Visual Studio</span>
+        <span>Algorithmique</span>
+    </div>
+
+    <a href="projets/brawl-dice.html"
+       class="btn secondaire">
+        Voir le projet →
+    </a>
+
+</article>
+
+                <article class="carte projet">
+
+    <img src="images/debian/virtualbox.png"
+         alt="Machine virtuelle Debian 13">
+
+    <span class="icone-tech">PROJECT_03</span>
+
+    <h3>Administration système sous Debian 13</h3>
+
+    <p class="date">3 et 4 décembre 2026</p>
+
+    <p>
+        Administration d'un système Linux dans une
+        machine virtuelle VirtualBox, gestion des
+        utilisateurs, des permissions, des paquets
+        logiciels et des services réseau.
+    </p>
+
+    <div class="tags">
+        <span>Debian 13</span>
+        <span>Linux</span>
+        <span>VirtualBox</span>
+        <span>Bash</span>
+        <span>SSH</span>
+        <span>DNS</span>
+    </div>
+
+    <a href="projets/debian.html" class="btn secondaire">
+        Voir le projet →
+    </a>
+
+</article>
+
+            </div>
+
+        </section>
+
+
+        <!-- STAGES -->
+
+        <section id="stages" class="section">
+
+            <p class="etiquette">06 — EXPÉRIENCES</p>
+
+            <h2 class="titre">Mes stages professionnels</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+
+                    <img src="images/stage1.jpg"
+                        alt="Entreprise du premier stage">
+
+                    <h3>Stage de Terminal</h3>
+
+                    <p>Entreprise : Alstom Belfort</p>
+
+                    <p>Période :  novembre 2026- decembre 2025</p>
+                    <p>
+                        J'ai effectué mon stage chez Forvia Clean Mobility, au centre de recherche et développement de Bavans. Mes missions portaient sur la mise en conformité NIS 2, l'analyse des risques de phishing à l'aide d'Excel et la sensibilisation aux risques liés à l'intelligence artificielle. Cette expérience m'a permis de développer mes compétences en cybersécurité et en gestion des risques informatiques.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <img src="images/stage2.jpg"
+                        alt="Entreprise du deuxième stage">
+
+                    <h3>Stage de Premiere</h3>
+
+                    <p>Entreprise : Forvia Bavans</p>
+
+                    <p>Période : janvier2025 - fevrier 2025</p>
+
+                    <p>
+                        Lors de mon stage chez Forvia Clean Mobility à Bavans, de janvier à février 2025, j'ai participé à la mise en conformité avec la directive NIS 2, créé un outil Excel d'évaluation des risques de phishing et réalisé une présentation sur les risques de l'intelligence artificielle en entreprise. Ce stage m'a permis de développer mes compétences en cybersécurité, en analyse des risques et en communication professionnelle.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+
+        </section>
+
+
+        <!-- TABLEAU DE SYNTHESE ET CV -->
+
+        <section id="cv" class="section">
+
+    <span class="etiquette">
+        08 — RESSOURCES
+    </span>
+
+    <h2 class="titre">
+        Ressources professionnelles
+    </h2>
+
+    <div class="grille deux-colonnes grille-ressources">
+
+        <!-- CARTE CV -->
+
+        <article class="carte">
+
+            <h3>Curriculum vitae</h3>
+
+            <p>
+                Retrouvez mon parcours, mes compétences
+                et mes expériences professionnelles.
+            </p>
+
+            <div class="boutons-ressources">
+
+                <a href="cv.html" class="btn">
+                    Consulter mon CV
+                </a>
+
+                <a href="documents/cv.pdf"
+                   class="btn secondaire" download>
+                    Télécharger mon CV
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- CARTE ENVIRONNEMENT TECHNIQUE -->
+
+        <article class="carte">
+
+            <h3>Mon environnement technique</h3>
+
+            <p>
+                Découvrez les principaux systèmes
+                d'exploitation, logiciels, technologies
+                et outils informatiques utilisés durant
+                ma formation en BTS SIO SISR.
+            </p>
+
+            <div class="boutons-ressources">
+
+                <a href="environnement.html" class="btn">
+                    Consulter mon environnement technique →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+ 
+
+
+        <!-- CONTACT -->
+
+<section id="contact" class="section">
+
+    <span class="etiquette">09 — CONTACT</span>
+
+    <h2 class="titre">Me contacter</h2>
+
+    <p class="contact-intro">
+        Pour toute information concernant mon parcours,
+        mes projets ou mes expériences professionnelles,
+        n'hésitez pas à me contacter.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- COORDONNEES A GAUCHE -->
+
+        <div class="contact-infos">
+
+            <h3>Mes coordonnées</h3>
+
+            <div class="contact-carte">
+                <span class="contact-icon">✉</span>
+
+                <div>
+                    <h4>Adresse e-mail</h4>
+
+                    <a href="mailto:yanis.laabany90@gmail.com">
+                        yanis.laabany90@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-carte">
+                <span class="contact-icon">⌖</span>
+
+                <div>
+                    <h4>Localisation</h4>
+                    <p>Dole, Belfort — France</p>
+                </div>
+            </div>
+
+            <div class="contact-carte">
+                <span class="contact-icon">⌘</span>
+
+                <div>
+                    <h4>Formation</h4>
+                    <p>BTS SIO — Option SISR</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FORMULAIRE A DROITE -->
+
+        <form class="contact-form"
+              action="https://formsubmit.co/yanis.laabany90@gmail.com"
+              method="POST">
+
+            <input type="hidden"
+                   name="_next"
+                   value="http://127.0.0.1:5500/merci.html">
+
+            <input type="hidden"
+                   name="_subject"
+                   value="Nouveau message depuis mon portfolio">
+
+            <input type="hidden"
+                   name="_template"
+                   value="table">
+
+            <h3>Envoyer un message</h3>
+
+            <div class="contact-champ">
+
+                <label for="nom">Nom et prénom</label>
+
+                <input type="text"
+                       id="nom"
+                       name="Nom"
+                       placeholder="Votre nom et prénom"
+                       required>
+
+            </div>
+
+            <div class="contact-champ">
+
+                <label for="email">Adresse e-mail</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Votre adresse e-mail"
+                       required>
+
+            </div>
+
+            <div class="contact-champ">
+
+                <label for="sujet">Sujet</label>
+
+                <input type="text"
+                       id="sujet"
+                       name="Sujet"
+                       placeholder="Sujet de votre message"
+                       required>
+
+            </div>
+
+            <div class="contact-champ">
+
+                <label for="message">Message</label>
+
+                <textarea id="message"
+                          name="Message"
+                          rows="6"
+                          placeholder="Écrivez votre message..."
+                          required></textarea>
+
+            </div>
+
+            <button type="submit" class="contact-btn">
+                Envoyer le message →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- TABLEAU DE SYNTHESE -->
+
+<section id="synthese" class="section">
+
+    <span class="etiquette">TABLEAU DE SYNTHESE</span>
+
+    <h2 class="titre">Mon tableau de synthèse E4</h2>
+
+    <article class="carte">
+
+        <h3>Tableau de synthèse — BTS SIO SISR</h3>
+
+        <p>
+            Retrouvez mon tableau de synthèse présentant
+            mes réalisations professionnelles et les
+            compétences travaillées durant ma formation.
+        </p>
+
+ <a href="projets/synthese.html" class="btn">
+    Voir mon tableau de synthèse →
+</a>
+
+    </article>
+
+</section>
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+
+        <a href="#accueil" class="logo">Yanis Laabany<span>.</span></a>
+
+        <p>
+            © <span id="annee">2026</span> Yanis Laabany
+            — Portfolio BTS SIO SISR
+        </p>
+
+        <p>Réalisé en HTML, CSS et JavaScript.</p>
+
+    </footer>
+
+
+    <!-- BOUTON RETOUR EN HAUT -->
+
+    <button id="retour-haut" aria-label="Retour en haut">
+        ↑
+    </button>
+
+</body>
+
+</html>

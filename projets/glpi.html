@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Projet GLPI - Yanis Laabany</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <!-- ../images/ -->
+</head>
+
+<body>
+<body>
+
+    <header>
+        <nav class="navbar"> 
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                YANIS<span>.</span>
+            </a>
+
+            <a href="../index.html#projets"
+               class="btn secondaire">
+                ← Retour au portfolio
+            </a>
+
+        </nav>
+    </header>
+
+    <main class="page-projet">
+
+        <!-- PRESENTATION GENERALE -->
+
+        <section class="projet-entete">
+
+            <span class="etiquette">
+                PROJECT_01 // SYSTEMES & RESEAUX
+            </span>
+
+            <h1>Mise en place d'un serveur GLPI</h1>
+
+            <p class="date">
+                Novembre 2026 — Projet scolaire
+            </p>
+
+            <p>
+                Déploiement d'une solution de gestion
+                du parc informatique et de suivi
+                des incidents au sein d'une entreprise
+                fictive nommée TechSolutions.
+            </p>
+
+            <div class="tags">
+                <span>GLPI</span>
+                <span>Debian</span>
+                <span>VirtualBox</span>
+                <span>Apache</span>
+                <span>MariaDB</span>
+                <span>PHP 8.3</span>
+            </div>
+
+            <div class="boutons">
+
+                <a href="#realisation" class="btn">
+                    Découvrir ma réalisation
+                </a>
+
+                <a href="../documents/glpi.pdf"
+                   class="btn secondaire" download>
+                    Télécharger le compte rendu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTEXTE -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">01 // CONTEXTE</span>
+
+            <h2>Présentation du projet</h2>
+
+            <p>
+                Dans le cadre de ma formation en BTS SIO,
+                j'ai réalisé un projet de mise en place
+                de GLPI pour une entreprise fictive
+                composée de 30 collaborateurs.
+            </p>
+
+            <p>
+                L'objectif était de centraliser la gestion
+                du matériel informatique, des utilisateurs,
+                des licences logicielles et des demandes
+                d'assistance.
+            </p>
+
+            <div class="chiffres">
+
+                <div>
+                    <strong>30</strong>
+                    <span>Collaborateurs fictifs</span>
+                </div>
+
+                <div>
+                    <strong>2</strong>
+                    <span>Sites informatiques</span>
+                </div>
+
+                <div>
+                    <strong>1</strong>
+                    <span>Incident traité</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBJECTIFS -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">02 // OBJECTIFS</span>
+
+            <h2>Les objectifs du projet</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+                    <h3>Administration système</h3>
+                    <p>
+                        Préparer un environnement
+                        serveur sous Debian.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Gestion du parc</h3>
+                    <p>
+                        Centraliser les équipements
+                        et les licences logicielles.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Gestion des utilisateurs</h3>
+                    <p>
+                        Configurer les comptes,
+                        les profils et les habilitations.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Support informatique</h3>
+                    <p>
+                        Traiter un incident depuis
+                        sa déclaration jusqu'à sa clôture.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- REALISATION ET IMAGES -->
+
+        <section class="bloc-projet" id="realisation">
+
+            <span class="etiquette">03 // REALISATION</span>
+
+            <h2>Les étapes de mon projet</h2>
+
+            <p>
+                Voici les principales étapes de mon travail,
+                accompagnées de captures d'écran réalisées
+                pendant le TP.
+            </p>
+
+
+            <!-- ETAPE 1 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/installation.png"
+                   target="_blank" rel="noopener">
+
+<img src="../images/installation.png"
+     alt="Préparation du serveur Debian">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_01</span>
+
+                    <h3>Préparation du serveur</h3>
+
+                    <p>
+                        J'ai utilisé une machine virtuelle
+                        Debian sous VirtualBox avec Apache,
+                        MariaDB et PHP 8.3.
+                    </p>
+
+                    <p>
+                        J'ai effectué la mise à jour du
+                        système et résolu les problèmes
+                        de permissions administrateur.
+                    </p>
+
+                    <div class="tags">
+                        <span>Linux</span>
+                        <span>Debian</span>
+                        <span>VirtualBox</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 2 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/connexion.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/connexion.png"
+                         alt="Interface de connexion GLPI"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_02</span>
+
+                    <h3>Accès à GLPI</h3>
+
+                    <p>
+                        J'ai accédé à l'interface web de
+                        GLPI depuis le navigateur de
+                        ma machine virtuelle.
+                    </p>
+
+                    <p>
+                        J'ai également supprimé le fichier
+                        install.php afin de sécuriser
+                        l'installation.
+                    </p>
+
+                    <div class="tags">
+                        <span>Apache</span>
+                        <span>PHP</span>
+                        <span>GLPI</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 3 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/entites.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/entites.png"
+                         alt="Organisation des entités GLPI"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_03</span>
+
+                    <h3>Organisation de l'entreprise</h3>
+
+                    <p>
+                        J'ai créé une entité principale
+                        TechSolutions et deux sous-entités :
+                        Siege-Dole et Agence-Lons.
+                    </p>
+
+                    <p>
+                        Cette organisation permet de
+                        séparer les équipements et les
+                        incidents selon leur site.
+                    </p>
+
+                    <div class="tags">
+                        <span>Entités</span>
+                        <span>Administration</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 4 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/utilisateurs.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/utilisateurs.png"
+                         alt="Gestion des habilitations"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_04</span>
+
+                    <h3>Gestion des utilisateurs</h3>
+
+                    <p>
+                        J'ai créé différents comptes
+                        utilisateurs avec des droits
+                        adaptés à leurs fonctions.
+                    </p>
+
+                    <p>
+                        Les profils utilisés sont
+                        Super-Admin, Technician
+                        et Self-Service.
+                    </p>
+
+                    <div class="tags">
+                        <span>Habilitations</span>
+                        <span>Profils</span>
+                        <span>Sécurité</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 5 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/inventaire.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/inventaire.png"
+                         alt="Inventaire du matériel informatique"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_05</span>
+
+                    <h3>Gestion du parc informatique</h3>
+
+                    <p>
+                        J'ai ajouté un ordinateur Dell
+                        OptiPlex 7090 nommé PC-DEV-01
+                        dans l'inventaire GLPI.
+                    </p>
+
+                    <p>
+                        Le poste a été affecté à un
+                        utilisateur afin de faciliter
+                        le suivi du matériel.
+                    </p>
+
+                    <div class="tags">
+                        <span>Inventaire</span>
+                        <span>Matériel</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 6 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/licences.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/licences.png"
+                         alt="Gestion des licences logicielles"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_06</span>
+
+                    <h3>Gestion des licences</h3>
+
+                    <p>
+                        J'ai enregistré une licence
+                        Microsoft Office 2021 Business
+                        dans GLPI.
+                    </p>
+
+                    <p>
+                        Cette licence a ensuite été
+                        associée au poste PC-DEV-01.
+                    </p>
+
+                    <div class="tags">
+                        <span>Logiciels</span>
+                        <span>Licences</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 7 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/ticket.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/ticket.png"
+                         alt="Création d'un ticket GLPI"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_07</span>
+
+                    <h3>Gestion des incidents</h3>
+
+                    <p>
+                        J'ai simulé une demande
+                        d'assistance concernant un
+                        écran noir au démarrage.
+                    </p>
+
+                    <p>
+                        Le ticket a été créé avec
+                        une urgence haute, puis
+                        attribué à un technicien.
+                    </p>
+
+                    <div class="tags">
+                        <span>Helpdesk</span>
+                        <span>Ticketing</span>
+                        <span>Support</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 8 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/resolution.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/resolution.png"
+                         alt="Résolution et clôture du ticket"
+                         loading="lazy">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_08</span>
+
+                    <h3>Résolution de l'incident</h3>
+
+                    <p>
+                        Après la simulation de
+                        l'intervention, la solution
+                        a été enregistrée dans GLPI.
+                    </p>
+
+                    <p>
+                        L'utilisatrice a validé la
+                        solution et le ticket a été
+                        clôturé le 26 novembre 2026.
+                    </p>
+
+                    <div class="tags">
+                        <span>Diagnostic</span>
+                        <span>Résolution</span>
+                        <span>Traçabilité</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- COMPETENCES -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">04 // COMPETENCES</span>
+
+            <h2>Compétences développées</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+                    <h3>Administration Linux</h3>
+                    <p>
+                        Utilisation des commandes Linux
+                        et gestion des permissions.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Virtualisation</h3>
+                    <p>
+                        Utilisation d'un environnement
+                        virtualisé avec VirtualBox.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Gestion du patrimoine informatique</h3>
+                    <p>
+                        Inventaire du matériel,
+                        gestion des licences et des droits.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Assistance aux utilisateurs</h3>
+                    <p>
+                        Création, attribution, suivi
+                        et clôture des tickets.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BILAN -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">05 // BILAN</span>
+
+            <h2>Mon bilan personnel</h2>
+
+            <p>
+                Ce projet m'a permis de découvrir
+                le fonctionnement d'un service
+                informatique et les outils utilisés
+                pour administrer un parc informatique.
+            </p>
+
+            <p>
+                J'ai développé mes compétences en
+                administration système, en gestion
+                des utilisateurs et en résolution
+                des incidents informatiques.
+            </p>
+
+            <div class="resultat-projet">
+
+                <h3>✓ Projet terminé</h3>
+
+                <p>
+                    Environnement GLPI opérationnel
+                    et incident simulé traité jusqu'à
+                    sa clôture.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENTATION -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">06 // DOCUMENTATION</span>
+
+            <h2>Compte rendu complet</h2>
+
+            <p>
+                Retrouvez l'intégralité de mon travail,
+                les manipulations techniques et toutes
+                mes captures d'écran dans mon compte rendu.
+            </p>
+
+            <div class="boutons">
+
+                <a href="../documents/glpi.pdf"
+                   class="btn"
+                   target="_blank" rel="noopener">
+                    Consulter le PDF
+                </a>
+
+                <a href="../documents/glpi.pdf"
+                   class="btn secondaire" download>
+                    Télécharger le PDF
+                </a>
+
+            </div>
+
+        </section>
+
+        <a href="../index.html#projets"
+           class="btn secondaire">
+            ← Retour aux projets
+        </a>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Yanis Laabany — BTS SIO SISR</p>
+        <span class="footer-status">● SYSTEM ONLINE</span>
+    </footer>
+
+</body>
+</html>

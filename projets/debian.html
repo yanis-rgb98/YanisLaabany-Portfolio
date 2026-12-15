@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Debian 13 | Yanis Laabany</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                YANIS<span>.</span>
+            </a>
+
+            <a href="../index.html#projets"
+               class="btn secondaire">
+                ← Retour au portfolio
+            </a>
+
+        </nav>
+    </header>
+
+    <main class="page-projet">
+
+        <!-- PRESENTATION DU PROJET -->
+
+        <section class="projet-entete">
+
+            <span class="etiquette">
+                PROJECT_03 — SISR
+            </span>
+
+            <h1>Administration système sous Debian 13</h1>
+
+            <p class="date">3 et 4 décembre 2026</p>
+
+            <p>
+                Administration d'un système Linux dans
+                une machine virtuelle VirtualBox.
+                Gestion des utilisateurs, des permissions,
+                des logiciels et des services réseau.
+            </p>
+
+            <div class="tags">
+                <span>Debian 13</span>
+                <span>Linux</span>
+                <span>VirtualBox</span>
+                <span>Bash</span>
+                <span>SSH</span>
+                <span>DNS</span>
+                <span>PuTTY</span>
+            </div>
+
+            <a href="#realisation" class="btn">
+                Découvrir le projet ↓
+            </a>
+
+            <a href="../documents/debian.docx"
+               class="btn secondaire" download>
+                Télécharger le compte rendu
+            </a>
+
+        </section>
+
+        <!-- CONTEXTE -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">01 — CONTEXTE</span>
+
+            <h2>Contexte du projet</h2>
+
+            <p>
+                Dans le cadre de ma première année de
+                BTS SIO, option SISR, j'ai réalisé un
+                travail pratique portant sur
+                l'administration d'un système Linux.
+            </p>
+
+            <p>
+                Ce projet s'inscrit dans le bloc 1-5 :
+                Mettre à disposition des utilisateurs
+                un service informatique.
+            </p>
+
+            <p>
+                J'ai utilisé Debian 13 dans une machine
+                virtuelle VirtualBox afin de découvrir
+                et de pratiquer les principales
+                commandes d'administration système.
+            </p>
+
+        </section>
+
+        <!-- OBJECTIFS -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">02 — OBJECTIFS</span>
+
+            <h2>Les objectifs du projet</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+                    <h3>Administration système</h3>
+                    <p>
+                        Utiliser les commandes Linux
+                        pour administrer un système
+                        d'exploitation Debian.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Gestion des utilisateurs</h3>
+                    <p>
+                        Créer des comptes et gérer
+                        les droits d'accès aux fichiers.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Gestion des logiciels</h3>
+                    <p>
+                        Utiliser les gestionnaires
+                        de paquets APT et DPKG.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Services réseau</h3>
+                    <p>
+                        Installer un serveur SSH
+                        et effectuer des tests réseau.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ENVIRONNEMENT TECHNIQUE -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">
+                03 — ENVIRONNEMENT TECHNIQUE
+            </span>
+
+            <h2>Technologies utilisées</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+                    <h3>Debian 13</h3>
+                    <p>
+                        Distribution Linux libre utilisée
+                        pour l'administration système
+                        et les services informatiques.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>VirtualBox</h3>
+                    <p>
+                        Logiciel de virtualisation
+                        permettant d'exécuter plusieurs
+                        systèmes sur un même ordinateur.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>OpenSSH</h3>
+                    <p>
+                        Service permettant d'administrer
+                        un ordinateur à distance grâce
+                        à une connexion sécurisée.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>PuTTY</h3>
+                    <p>
+                        Client SSH permettant de se
+                        connecter à distance à un
+                        serveur depuis Windows.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- REALISATION -->
+
+        <section class="bloc-projet" id="realisation">
+
+            <span class="etiquette">
+                04 — REALISATION
+            </span>
+
+            <h2>Les étapes de réalisation</h2>
+
+            <!-- ETAPE 1 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/virtualbox.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/virtualbox.png"
+                         alt="Machine virtuelle Debian 13">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_01</span>
+
+                    <h3>Configuration de la machine virtuelle</h3>
+
+                    <p>
+                        J'ai utilisé une machine virtuelle
+                        Debian 13 dans VirtualBox pour
+                        réaliser les différentes
+                        manipulations du TP.
+                    </p>
+
+                    <p>
+                        Le TP prévoit une configuration
+                        réseau en mode pont afin de
+                        communiquer avec le réseau local.
+                    </p>
+
+                    <div class="tags">
+                        <span>VirtualBox</span>
+                        <span>Debian 13</span>
+                        <span>Virtualisation</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 2 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/utilisateurs (2).png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/utilisateurs (2).png"
+                         alt="Création des utilisateurs Linux">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_02</span>
+
+                    <h3>Création des comptes utilisateurs</h3>
+
+                    <p>
+                        J'ai utilisé le compte administrateur
+                        root pour créer mon compte personnel
+                        sur Debian.
+                    </p>
+
+                    <p>
+                        Cette étape m'a permis de comprendre
+                        la différence entre un utilisateur
+                        standard et un administrateur.
+                    </p>
+
+                    <div class="terminal">
+                        <p>$ su root</p>
+                        <p># adduser ylaabany2026</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>adduser</span>
+                        <span>root</span>
+                        <span>Utilisateurs</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 3 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/processus.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/processus.png"
+                         alt="Gestion des processus Linux">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_03</span>
+
+                    <h3>Gestion des processus</h3>
+
+                    <p>
+                        J'ai étudié les processus en cours
+                        d'exécution sur le système Debian.
+                    </p>
+
+                    <p>
+                        J'ai identifié le PID du moniteur
+                        système et étudié la suspension
+                        des processus ainsi que leur
+                        isolation entre Windows et Debian.
+                    </p>
+
+                    <div class="terminal">
+                        <p>$ pgrep -f gnome-system-monitor</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>PID</span>
+                        <span>pgrep</span>
+                        <span>Processus</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 4 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/fichiers.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/fichiers.png"
+                         alt="Manipulation des fichiers Linux">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_04</span>
+
+                    <h3>Navigation et gestion des fichiers</h3>
+
+                    <p>
+                        J'ai utilisé le terminal Linux
+                        pour naviguer dans les répertoires,
+                        créer et modifier des fichiers.
+                    </p>
+
+                    <p>
+                        J'ai également effectué des
+                        recherches et vérifié le contenu
+                        des fichiers.
+                    </p>
+
+                    <div class="terminal">
+                        <p>pwd — Répertoire actuel</p>
+                        <p>ls — Lister les fichiers</p>
+                        <p>cd — Changer de répertoire</p>
+                        <p>nano — Modifier un fichier</p>
+                        <p>cat — Afficher le contenu</p>
+                        <p>cp — Copier un fichier</p>
+                        <p>find — Rechercher un fichier</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>Bash</span>
+                        <span>Terminal</span>
+                        <span>Fichiers</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 5 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/permissions.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/permissions.png"
+                         alt="Permissions des fichiers Linux">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_05</span>
+
+                    <h3>Gestion des droits et permissions</h3>
+
+                    <p>
+                        J'ai étudié les permissions Linux
+                        afin de comprendre les droits
+                        attribués aux utilisateurs.
+                    </p>
+
+                    <p>
+                        J'ai modifié les permissions et
+                        le propriétaire de fichiers de test.
+                    </p>
+
+                    <div class="terminal">
+                        <p>r — Lecture</p>
+                        <p>w — Ecriture</p>
+                        <p>x — Exécution</p>
+                        <p>chmod — Modifier les droits</p>
+                        <p>chown — Modifier le propriétaire</p>
+                        <p>ls -l — Afficher les permissions</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>chmod</span>
+                        <span>chown</span>
+                        <span>Sécurité</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 6 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/paquets.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/paquets.png"
+                         alt="Gestion des paquets Debian">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_06</span>
+
+                    <h3>Gestion des paquets logiciels</h3>
+
+                    <p>
+                        J'ai utilisé les outils de gestion
+                        des paquets disponibles sur Debian
+                        pour administrer les logiciels.
+                    </p>
+
+                    <p>
+                        Après avoir rencontré un problème
+                        de permissions, j'ai ajouté mon
+                        compte au groupe sudo.
+                    </p>
+
+                    <p>
+                        J'ai travaillé sur les dépôts APT
+                        et Synaptic, sans effectuer de
+                        mise à jour complète du système.
+                    </p>
+
+                    <div class="terminal">
+                        <p>apt update</p>
+                        <p>apt-get</p>
+                        <p>dpkg</p>
+                        <p>usermod</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>APT</span>
+                        <span>DPKG</span>
+                        <span>Sudo</span>
+                        <span>Synaptic</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 7 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/ssh.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/ssh.png"
+                         alt="Connexion SSH avec PuTTY">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_07</span>
+
+                    <h3>Administration à distance avec SSH</h3>
+
+                    <p>
+                        J'ai installé le service OpenSSH
+                        sur ma machine virtuelle Debian
+                        après avoir rencontré un verrou APT.
+                    </p>
+
+                    <p>
+                        J'ai vérifié que le service était
+                        actif, puis établi une connexion
+                        distante depuis Windows avec PuTTY.
+                    </p>
+
+                    <div class="terminal">
+                        <p>$ systemctl status ssh</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>OpenSSH</span>
+                        <span>PuTTY</span>
+                        <span>Administration distante</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ETAPE 8 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/reseau.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/reseau.png"
+                         alt="Tests de connectivité réseau">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_08</span>
+
+                    <h3>Diagnostic réseau et DNS</h3>
+
+                    <p>
+                        J'ai réalisé différents tests
+                        pour vérifier la connectivité
+                        réseau et la résolution DNS.
+                    </p>
+
+                    <p>
+                        Le test ping a obtenu 10 réponses
+                        sur 10 avec un temps moyen
+                        de 21,388 ms.
+                    </p>
+
+                    <p>
+                        Le test traceroute n'a pas permis
+                        de déterminer le nombre réel
+                        de routeurs traversés.
+                    </p>
+
+                    <div class="terminal">
+                        <p>host — Résolution DNS</p>
+                        <p>ping — Test de connectivité</p>
+                        <p>traceroute — Analyse du trajet</p>
+                    </div>
+
+                    <div class="tags">
+                        <span>DNS</span>
+                        <span>IPv4</span>
+                        <span>ICMP</span>
+                        <span>Réseau</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- COMPETENCES -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">
+                05 — COMPETENCES
+            </span>
+
+            <h2>Compétences travaillées</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+
+                    <h3>Administration Linux</h3>
+
+                    <p>
+                        Utilisation du terminal,
+                        gestion des fichiers, des
+                        utilisateurs et des processus.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Virtualisation</h3>
+
+                    <p>
+                        Utilisation d'une machine
+                        virtuelle dans VirtualBox.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Sécurité informatique</h3>
+
+                    <p>
+                        Gestion des permissions,
+                        des propriétaires et des
+                        privilèges administrateur.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Administration réseau</h3>
+
+                    <p>
+                        Installation du service SSH,
+                        résolution DNS et tests
+                        de connectivité.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- DIFFICULTES -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">
+                06 — DIFFICULTES
+            </span>
+
+            <h2>Difficultés rencontrées</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+
+                    <h3>Permissions administrateur</h3>
+
+                    <p>
+                        Certaines commandes nécessitaient
+                        des droits administrateur.
+                        J'ai résolu ce problème en ajoutant
+                        mon utilisateur au groupe sudo.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Installation du service SSH</h3>
+
+                    <p>
+                        Un verrou APT empêchait
+                        l'installation du service.
+                        J'ai rencontré et résolu cette
+                        difficulté avant de poursuivre
+                        la configuration SSH.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- BILAN -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">07 — BILAN</span>
+
+            <h2>Bilan du projet</h2>
+
+            <p>
+                Ce projet m'a permis de développer
+                mes connaissances en administration
+                système Linux et en virtualisation.
+            </p>
+
+            <p>
+                J'ai appris à utiliser les principales
+                commandes Linux, à gérer les utilisateurs,
+                à modifier les permissions et à
+                administrer une machine à distance.
+            </p>
+
+            <p>
+                Ces compétences sont importantes
+                dans le cadre de ma formation BTS SIO
+                option SISR et de mon futur parcours
+                dans les systèmes et réseaux.
+            </p>
+
+        </section>
+
+        <!-- DOCUMENTATION -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">
+                08 — DOCUMENTATION
+            </span>
+
+            <h2>Compte rendu du projet</h2>
+
+            <p>
+                Retrouvez mon compte rendu complet
+                contenant les captures d'écran,
+                les commandes Linux et les
+                explications des manipulations réalisées.
+            </p>
+
+            <a href="../documents/debian.docx"
+               class="btn" download>
+                Télécharger le compte rendu Word
+            </a>
+
+        </section>
+
+        <!-- RETOUR -->
+
+        <section class="bloc-projet">
+
+            <a href="../index.html#projets"
+               class="btn secondaire">
+                ← Retour à mes projets
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+
+        <p>
+            © 2026 Yanis Laabany — Portfolio BTS SIO SISR
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

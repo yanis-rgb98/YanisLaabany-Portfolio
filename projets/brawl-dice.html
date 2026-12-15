@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Brawl Dice | Yanis Laabany</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script src="../script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                YANIS<span>.</span>
+            </a>
+
+            <a href="../index.html#projets"
+               class="btn secondaire">
+                ← Retour au portfolio
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main class="page-projet">
+
+        <!-- PRESENTATION DU PROJET -->
+
+        <section class="projet-entete">
+
+            <span class="etiquette">
+                PROJECT_02 — DEVELOPPEMENT
+            </span>
+
+            <h1>Brawl Dice</h1>
+
+            <h2>Développement d'un jeu de combat de dés</h2>
+
+            <p class="date">
+                BTS SIO — Première année
+            </p>
+
+            <p>
+                Création d'une application graphique
+                permettant à deux joueurs de s'affronter
+                dans un jeu de combat basé sur des
+                lancers de dés.
+            </p>
+
+            <div class="tags">
+                <span>C#</span>
+                <span>WPF</span>
+                <span>XAML</span>
+                <span>Visual Studio</span>
+                <span>Algorithmique</span>
+            </div>
+
+            <div class="boutons">
+
+                <a href="#realisation" class="btn">
+                    Découvrir le projet
+                </a>
+
+                <a href="../documents/brawl-dice.pdf"
+                   class="btn secondaire" download>
+                    Télécharger le compte rendu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTEXTE -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">01 — CONTEXTE</span>
+
+            <h2>Contexte du projet</h2>
+
+            <p>
+                Dans le cadre de ma première année
+                de BTS SIO, j'ai réalisé un travail
+                pratique de développement consistant
+                à créer un jeu de combat de dés
+                nommé Brawl Dice.
+            </p>
+
+            <p>
+                L'objectif était de concevoir une
+                application graphique fonctionnelle
+                en utilisant Visual Studio, le langage
+                C# et la technologie WPF.
+            </p>
+
+            <p>
+                Ce projet m'a permis de mettre en
+                pratique mes connaissances en
+                programmation, en algorithmique
+                et en conception d'interfaces.
+            </p>
+
+            <div class="chiffres">
+
+                <div>
+                    <strong>2</strong>
+                    <span>Joueurs</span>
+                </div>
+
+                <div>
+                    <strong>10</strong>
+                    <span>PV par joueur</span>
+                </div>
+
+                <div>
+                    <strong>5</strong>
+                    <span>Manches avant mort subite</span>
+                </div>
+
+                <div>
+                    <strong>6</strong>
+                    <span>Faces par dé</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBJECTIFS -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">02 — OBJECTIFS</span>
+
+            <h2>Objectifs du projet</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+
+                    <span class="icone-tech">OBJECTIF_01</span>
+
+                    <h3>Interface graphique</h3>
+
+                    <p>
+                        Concevoir une interface utilisateur
+                        avec WPF et XAML.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <span class="icone-tech">OBJECTIF_02</span>
+
+                    <h3>Programmation en C#</h3>
+
+                    <p>
+                        Développer la logique du jeu
+                        et les interactions entre
+                        les différents composants.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <span class="icone-tech">OBJECTIF_03</span>
+
+                    <h3>Gestion des données</h3>
+
+                    <p>
+                        Gérer les pseudos, les points
+                        de vie, les résultats des dés
+                        et le nombre de manches.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <span class="icone-tech">OBJECTIF_04</span>
+
+                    <h3>Tests et validation</h3>
+
+                    <p>
+                        Vérifier le fonctionnement
+                        du jeu et contrôler les
+                        erreurs de saisie.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- REGLES DU JEU -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">03 — FONCTIONNEMENT</span>
+
+            <h2>Les règles du jeu</h2>
+
+            <ul>
+
+                <li>
+                    Chaque joueur commence avec
+                    10 points de vie.
+                </li>
+
+                <li>
+                    À chaque manche, les deux joueurs
+                    lancent un dé à six faces.
+                </li>
+
+                <li>
+                    Le joueur ayant obtenu le plus
+                    grand nombre remporte la manche.
+                </li>
+
+                <li>
+                    La différence entre les deux dés
+                    correspond aux dégâts infligés
+                    au perdant.
+                </li>
+
+                <li>
+                    En cas d'égalité, aucun joueur
+                    ne perd de point de vie.
+                </li>
+
+                <li>
+                    Après cinq manches, si les deux
+                    joueurs sont encore en vie,
+                    la partie passe en mort subite.
+                </li>
+
+                <li>
+                    Le premier joueur atteignant
+                    zéro point de vie perd la partie.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- REALISATION -->
+
+        <section class="bloc-projet" id="realisation">
+
+            <span class="etiquette">04 — REALISATION</span>
+
+            <h2>Les étapes de réalisation</h2>
+
+
+            <!-- ETAPE 1 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-dice/brawl-accueil.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-accueil.png"
+                         alt="Fenêtre principale de Brawl Dice">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_01</span>
+
+                    <h3>Création de la fenêtre principale</h3>
+
+                    <p>
+                        J'ai créé la fenêtre principale
+                        de l'application avec XAML.
+                        Elle contient un message de
+                        bienvenue ainsi que deux boutons
+                        permettant de jouer ou de
+                        consulter les règles.
+                    </p>
+
+                    <div class="tags">
+                        <span>WPF</span>
+                        <span>XAML</span>
+                        <span>Interface graphique</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 2 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-regles.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-regles.png"
+                         alt="Page des règles du jeu">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_02</span>
+
+                    <h3>Création de la page des règles</h3>
+
+                    <p>
+                        J'ai réalisé une page présentant
+                        les règles du jeu, le système
+                        de combat, les points de vie
+                        et les conditions de victoire.
+                    </p>
+
+                    <p>
+                        Un bouton Retour permet de
+                        revenir à l'interface précédente.
+                    </p>
+
+                    <div class="tags">
+                        <span>XAML</span>
+                        <span>Navigation</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 3 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-pseudos.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-pseudos.png"
+                         alt="Saisie des pseudos des joueurs">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_03</span>
+
+                    <h3>Saisie des pseudos</h3>
+
+                    <p>
+                        Avant de commencer une partie,
+                        les deux joueurs doivent
+                        renseigner leur pseudo.
+                    </p>
+
+                    <p>
+                        Les pseudos sont ensuite
+                        transmis à la page du jeu
+                        afin d'identifier les joueurs
+                        pendant le combat.
+                    </p>
+
+                    <div class="tags">
+                        <span>TextBox</span>
+                        <span>C#</span>
+                        <span>Variables</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 4 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-validation.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-validation.png"
+                         alt="Contrôle des erreurs de saisie">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_04</span>
+
+                    <h3>Validation des données</h3>
+
+                    <p>
+                        J'ai programmé un système
+                        permettant de vérifier que
+                        les pseudos sont correctement
+                        renseignés.
+                    </p>
+
+                    <p>
+                        Si un champ est vide ou contient
+                        encore le texte par défaut
+                        « Pseudo », il devient rouge
+                        et un message d'erreur apparaît.
+                        La partie ne peut pas démarrer.
+                    </p>
+
+                    <div class="tags">
+                        <span>Conditions</span>
+                        <span>Trim()</span>
+                        <span>IsNullOrEmpty()</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 5 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-debut.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-debut.png"
+                         alt="Début d'une partie de Brawl Dice">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_05</span>
+
+                    <h3>Initialisation de la partie</h3>
+
+                    <p>
+                        Au lancement du jeu, les pseudos
+                        sont affichés, les deux joueurs
+                        disposent de 10 points de vie
+                        et le compteur de manches
+                        est initialisé à zéro.
+                    </p>
+
+                    <div class="tags">
+                        <span>C#</span>
+                        <span>Constructeur</span>
+                        <span>Initialisation</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 6 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-manche.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-manche.png"
+                         alt="Lancement des dés et calcul des dégâts">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_06</span>
+
+                    <h3>Lancement des dés et calcul des dégâts</h3>
+
+                    <p>
+                        La classe Random permet de
+                        générer deux nombres aléatoires
+                        compris entre 1 et 6.
+                    </p>
+
+                    <p>
+                        Les résultats sont comparés
+                        afin de déterminer le gagnant
+                        de la manche. La méthode Math.Abs
+                        permet de calculer la différence
+                        entre les deux dés.
+                    </p>
+
+                    <p>
+                        Lors du test présenté, le premier
+                        joueur obtient 1 et le deuxième 3.
+                        Le premier joueur perd donc
+                        2 points de vie.
+                    </p>
+
+                    <div class="tags">
+                        <span>Random</span>
+                        <span>Math.Abs()</span>
+                        <span>Conditions</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 7 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-fin.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-fin.png"
+                         alt="Fin de partie et affichage du gagnant">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_07</span>
+
+                    <h3>Gestion de la fin de partie</h3>
+
+                    <p>
+                        Lorsque les points de vie
+                        d'un joueur atteignent zéro,
+                        le programme affiche le gagnant
+                        et désactive le bouton Jouer.
+                    </p>
+
+                    <p>
+                        La méthode Math.Max empêche
+                        les points de vie de devenir
+                        négatifs.
+                    </p>
+
+                    <p>
+                        Si les deux joueurs sont encore
+                        en vie après cinq manches,
+                        le jeu passe en mort subite.
+                    </p>
+
+                    <div class="tags">
+                        <span>Math.Max()</span>
+                        <span>IsEnabled</span>
+                        <span>Conditions</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ETAPE 8 -->
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-rejouer.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-rejouer.png"
+                         alt="Réinitialisation de la partie">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <span class="icone-tech">ETAPE_08</span>
+
+                    <h3>Réinitialisation de la partie</h3>
+
+                    <p>
+                        J'ai développé une méthode
+                        ReinitialiserPartie() permettant
+                        de recommencer une partie.
+                    </p>
+
+                    <p>
+                        Les points de vie reviennent
+                        à 10, les résultats des dés
+                        sont effacés et le compteur
+                        revient à zéro.
+                        Les pseudos sont conservés.
+                    </p>
+
+                    <div class="tags">
+                        <span>Méthodes</span>
+                        <span>Evénements</span>
+                        <span>C#</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ARCHITECTURE -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">05 — ARCHITECTURE</span>
+
+            <h2>Organisation du programme</h2>
+
+            <article class="etape-projet">
+
+                <a href="../images/brawl-dice/brawl-architecture.png"
+                   target="_blank" rel="noopener">
+
+                    <img src="../images/brawl-dice/brawl-architecture.png"
+                         alt="Architecture du projet Visual Studio">
+
+                </a>
+
+                <div class="explication-projet">
+
+                    <h3>Structure des fichiers</h3>
+
+                    <p>
+                        Le projet est organisé en
+                        plusieurs fichiers permettant
+                        de séparer les interfaces
+                        graphiques et le code C#.
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            MainWindow.xaml :
+                            fenêtre principale.
+                        </li>
+
+                        <li>
+                            Acceuil.xaml :
+                            saisie des pseudos.
+                        </li>
+
+                        <li>
+                            Game.xaml :
+                            interface du jeu.
+                        </li>
+
+                        <li>
+                            Regles.xaml :
+                            présentation des règles.
+                        </li>
+
+                        <li>
+                            Fichiers .xaml.cs :
+                            logique et événements.
+                        </li>
+
+                        <li>
+                            App.xaml et App.config :
+                            définition et configuration
+                            de l'application.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- COMPETENCES -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">06 — COMPETENCES</span>
+
+            <h2>Compétences développées</h2>
+
+            <div class="grille deux-colonnes">
+
+                <article class="carte">
+
+                    <span class="icone-tech">SKILL_01</span>
+
+                    <h3>Programmation</h3>
+
+                    <p>
+                        Utilisation des variables,
+                        conditions, méthodes et
+                        événements en C#.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <span class="icone-tech">SKILL_02</span>
+
+                    <h3>Algorithmique</h3>
+
+                    <p>
+                        Mise en place d'une logique
+                        de combat, de calcul des dégâts
+                        et de détermination du gagnant.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <span class="icone-tech">SKILL_03</span>
+
+                    <h3>Conception graphique</h3>
+
+                    <p>
+                        Création d'interfaces avec
+                        WPF et XAML, gestion des boutons
+                        et navigation entre les pages.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <span class="icone-tech">SKILL_04</span>
+
+                    <h3>Tests et validation</h3>
+
+                    <p>
+                        Contrôle des données saisies
+                        et vérification des différentes
+                        fonctionnalités du programme.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BILAN -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">07 — BILAN</span>
+
+            <h2>Bilan du projet</h2>
+
+            <div class="resultat-projet">
+
+                <h3>✓ Application fonctionnelle</h3>
+
+                <p>
+                    Ce projet m'a permis de développer
+                    mes compétences en programmation C#
+                    et de découvrir la création
+                    d'applications graphiques avec WPF.
+                </p>
+
+                <p>
+                    J'ai appris à organiser les
+                    différentes pages d'une application,
+                    à contrôler les données saisies,
+                    à gérer les événements et à
+                    développer une logique de jeu.
+                </p>
+
+                <p>
+                    Les tests réalisés ont permis
+                    de vérifier le lancement des manches,
+                    le calcul des dégâts, la fin de partie
+                    et la réinitialisation du jeu.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENTATION -->
+
+        <section class="bloc-projet">
+
+            <span class="etiquette">08 — DOCUMENTATION</span>
+
+            <h2>Compte rendu du projet</h2>
+
+            <p>
+                Retrouvez mon compte rendu complet
+                contenant les captures d'écran,
+                les explications techniques et
+                les différentes parties du code.
+            </p>
+
+            <div class="boutons">
+
+                <a href="../documents/brawl-dice.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   class="btn">
+
+                    Consulter le compte rendu
+
+                </a>
+
+                <a href="../documents/brawl-dice.pdf"
+                   class="btn secondaire"
+                   download>
+
+                    Télécharger le PDF
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <a href="../index.html#projets"
+           class="btn secondaire">
+
+            ← Retour aux projets
+
+        </a>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © Yanis Laabany — Portfolio BTS SIO SISR
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
